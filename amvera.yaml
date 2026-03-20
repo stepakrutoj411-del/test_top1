@@ -1,0 +1,10 @@
+meta:
+  environment: python
+  toolchain:
+    name: pip
+    version: 3.10
+build:
+  input: .
+run:
+  persistence: []
+  command: gunicorn app:app --bind 0.0.0.0:80
